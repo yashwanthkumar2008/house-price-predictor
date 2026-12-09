@@ -1,0 +1,70 @@
+{
+  "best_model": "Linear Regression",
+  "results": {
+    "Linear Regression": {
+      "r2": 0.9646,
+      "mae": 11367.63,
+      "rmse": 14418.14
+    },
+    "Random Forest": {
+      "r2": 0.9503,
+      "mae": 13454.36,
+      "rmse": 17091.03
+    },
+    "Gradient Boosting": {
+      "r2": 0.9601,
+      "mae": 12135.29,
+      "rmse": 15306.57
+    }
+  },
+  "n_train": 2400,
+  "n_test": 600,
+  "features": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "distance_city_km",
+    "garage",
+    "furnished"
+  ],
+  "feature_ranges": {
+    "area_sqft": [
+      400.0,
+      3348.0
+    ],
+    "bedrooms": [
+      1.0,
+      6.0
+    ],
+    "bathrooms": [
+      1.0,
+      5.0
+    ],
+    "age_years": [
+      0.0,
+      50.0
+    ],
+    "distance_city_km": [
+      0.7,
+      45.0
+    ],
+    "garage": [
+      0.0,
+      1.0
+    ],
+    "furnished": [
+      0.0,
+      1.0
+    ]
+  },
+  "importances": {
+    "area_sqft": 0.5267765762264834,
+    "bedrooms": 0.05429356685598127,
+    "bathrooms": 0.07004910005443418,
+    "age_years": 0.12845514214263348,
+    "distance_city_km": 0.12683097297521959,
+    "garage": 0.05899961282842001,
+    "furnished": 0.034595028916828134
+  }
+}
